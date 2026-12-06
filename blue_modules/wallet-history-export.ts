@@ -262,7 +262,7 @@ export function createHistoryExportMenuActions(
       subactions: [
         {
           id: SHARE_ACCOUNTING_ACTION_ID,
-          text: loc.wallets.details_export_csv,
+          text: loc.wallets.details_export_share_csv,
           icon: { iconValue: 'tablecells' },
         },
         ...(platform === 'android'
@@ -285,7 +285,7 @@ export function createHistoryExportMenuActions(
       subactions: [
         {
           id: SHARE_BACKUP_ACTION_ID,
-          text: loc.wallets.details_export_bip329,
+          text: loc.wallets.details_export_share_bip329,
           subtitle: loc.wallets.details_export_bip329_description,
           icon: { iconValue: 'bitcoinsign' },
         },
@@ -327,7 +327,7 @@ export function createHistoryExportMenuActions(
                   subactions: [
                     {
                       id: SAVE_ACCOUNTING_ACTION_ID,
-                      text: loc.wallets.details_export_csv,
+                      text: loc.wallets.details_export_save_csv,
                       icon: { iconValue: 'tablecells' },
                     },
                   ],
@@ -341,7 +341,7 @@ export function createHistoryExportMenuActions(
                   subactions: [
                     {
                       id: SAVE_BACKUP_ACTION_ID,
-                      text: loc.wallets.details_export_bip329,
+                      text: loc.wallets.details_export_save_bip329,
                       subtitle: loc.wallets.details_export_bip329_description,
                       icon: { iconValue: 'bitcoinsign' },
                     },
