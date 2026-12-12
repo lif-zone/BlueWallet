@@ -1,6 +1,6 @@
 # [BlueWallet](https://bluewallet.pub.site) - Bitcoin, Lifcoin & Lightning Wallet
 
-### For the [Web](https://bluewallet.pub.site), [iOS](https://itunes.apple.com/us/app/bluewallet-bitcoin-wallet/id1376878040?l=ru&ls=1&mt=8) and [Android](https://play.google.com/store/apps/details?id=io.bluewallet.bluewallet)
+### For the [Web](https://bluewallet.pub.site) (non official), [iOS](https://itunes.apple.com/us/app/bluewallet-bitcoin-wallet/id1376878040?l=ru&ls=1&mt=8) and [Android](https://play.google.com/store/apps/details?id=io.bluewallet.bluewallet)
 
 [<img src="web/screenshot.png" width="100%">](https://bluewallet.pub.site)
 
